@@ -1,0 +1,41 @@
+===========================================
+COMANDI PER PUBBLICARE SU GITHUB
+Repository: PROJECT-WORK
+===========================================
+
+PREREQUISITI:
+1. Installa Git da: https://git-scm.com/download/win
+2. Riavvia il terminale dopo l'installazione
+
+OPZIONE 1 - Usa lo script automatico:
+   Esegui: setup-github.bat (Windows)
+   oppure: setup-github.ps1 (PowerShell)
+
+OPZIONE 2 - Comandi manuali:
+
+1. Inizializza Git:
+   git init
+
+2. Aggiungi tutti i file:
+   git add .
+
+3. Crea il primo commit:
+   git commit -m "Initial commit: Train Dashboard completo"
+
+4. Collega al repository GitHub (sostituisci USERNAME):
+   git remote add origin https://github.com/USERNAME/PROJECT-WORK.git
+
+5. Rinomina branch principale:
+   git branch -M main
+
+6. Carica su GitHub:
+   git push -u origin main
+
+NOTA: Se GitHub richiede autenticazione:
+- Vai su: https://github.com/settings/tokens
+- Crea un "Personal Access Token" (classic)
+- Usa il token come password quando richiesto
+
+===========================================
+
+

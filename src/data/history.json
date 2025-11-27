@@ -1,0 +1,362 @@
+[
+  {
+    "date": "2024-01-01",
+    "avgSpeed": 110,
+    "maxSpeed": 135,
+    "totalEnergy": 12000,
+    "avgPower": 3100,
+    "distance": 420
+  },
+  {
+    "date": "2024-01-02",
+    "avgSpeed": 112,
+    "maxSpeed": 137,
+    "totalEnergy": 12100,
+    "avgPower": 3150,
+    "distance": 430
+  },
+  {
+    "date": "2024-01-03",
+    "avgSpeed": 114,
+    "maxSpeed": 138,
+    "totalEnergy": 12200,
+    "avgPower": 3200,
+    "distance": 440
+  },
+  {
+    "date": "2024-01-04",
+    "avgSpeed": 115,
+    "maxSpeed": 140,
+    "totalEnergy": 12300,
+    "avgPower": 3220,
+    "distance": 445
+  },
+  {
+    "date": "2024-01-05",
+    "avgSpeed": 116,
+    "maxSpeed": 141,
+    "totalEnergy": 12400,
+    "avgPower": 3250,
+    "distance": 450
+  },
+  {
+    "date": "2024-01-06",
+    "avgSpeed": 117,
+    "maxSpeed": 142,
+    "totalEnergy": 12500,
+    "avgPower": 3280,
+    "distance": 455
+  },
+  {
+    "date": "2024-01-07",
+    "avgSpeed": 118,
+    "maxSpeed": 143,
+    "totalEnergy": 12600,
+    "avgPower": 3300,
+    "distance": 460
+  },
+  {
+    "date": "2024-01-08",
+    "avgSpeed": 115,
+    "maxSpeed": 140,
+    "totalEnergy": 12500,
+    "avgPower": 3200,
+    "distance": 450
+  },
+  {
+    "date": "2024-01-09",
+    "avgSpeed": 116,
+    "maxSpeed": 141,
+    "totalEnergy": 12550,
+    "avgPower": 3220,
+    "distance": 452
+  },
+  {
+    "date": "2024-01-10",
+    "avgSpeed": 115,
+    "maxSpeed": 140,
+    "totalEnergy": 12500,
+    "avgPower": 3200,
+    "distance": 450
+  },
+  {
+    "date": "2024-01-11",
+    "avgSpeed": 118,
+    "maxSpeed": 142,
+    "totalEnergy": 12800,
+    "avgPower": 3350,
+    "distance": 480
+  },
+  {
+    "date": "2024-01-12",
+    "avgSpeed": 120,
+    "maxSpeed": 145,
+    "totalEnergy": 13000,
+    "avgPower": 3400,
+    "distance": 500
+  },
+  {
+    "date": "2024-01-13",
+    "avgSpeed": 122,
+    "maxSpeed": 148,
+    "totalEnergy": 13200,
+    "avgPower": 3450,
+    "distance": 520
+  },
+  {
+    "date": "2024-01-14",
+    "avgSpeed": 125,
+    "maxSpeed": 150,
+    "totalEnergy": 13500,
+    "avgPower": 3500,
+    "distance": 550
+  },
+  {
+    "date": "2024-01-15",
+    "avgSpeed": 128,
+    "maxSpeed": 152,
+    "totalEnergy": 13800,
+    "avgPower": 3600,
+    "distance": 580
+  },
+  {
+    "date": "2024-01-16",
+    "avgSpeed": 130,
+    "maxSpeed": 155,
+    "totalEnergy": 14000,
+    "avgPower": 3700,
+    "distance": 600
+  },
+  {
+    "date": "2024-01-17",
+    "avgSpeed": 132,
+    "maxSpeed": 157,
+    "totalEnergy": 14200,
+    "avgPower": 3750,
+    "distance": 620
+  },
+  {
+    "date": "2024-01-18",
+    "avgSpeed": 131,
+    "maxSpeed": 156,
+    "totalEnergy": 14100,
+    "avgPower": 3720,
+    "distance": 610
+  },
+  {
+    "date": "2024-01-19",
+    "avgSpeed": 133,
+    "maxSpeed": 158,
+    "totalEnergy": 14300,
+    "avgPower": 3780,
+    "distance": 630
+  },
+  {
+    "date": "2024-01-20",
+    "avgSpeed": 134,
+    "maxSpeed": 159,
+    "totalEnergy": 14400,
+    "avgPower": 3800,
+    "distance": 640
+  },
+  {
+    "date": "2024-01-21",
+    "avgSpeed": 135,
+    "maxSpeed": 160,
+    "totalEnergy": 14500,
+    "avgPower": 3850,
+    "distance": 650
+  },
+  {
+    "date": "2024-01-22",
+    "avgSpeed": 133,
+    "maxSpeed": 158,
+    "totalEnergy": 14300,
+    "avgPower": 3780,
+    "distance": 630
+  },
+  {
+    "date": "2024-01-23",
+    "avgSpeed": 132,
+    "maxSpeed": 157,
+    "totalEnergy": 14200,
+    "avgPower": 3750,
+    "distance": 620
+  },
+  {
+    "date": "2024-01-24",
+    "avgSpeed": 131,
+    "maxSpeed": 156,
+    "totalEnergy": 14100,
+    "avgPower": 3720,
+    "distance": 610
+  },
+  {
+    "date": "2024-01-25",
+    "avgSpeed": 130,
+    "maxSpeed": 155,
+    "totalEnergy": 14000,
+    "avgPower": 3700,
+    "distance": 600
+  },
+  {
+    "date": "2024-01-26",
+    "avgSpeed": 129,
+    "maxSpeed": 154,
+    "totalEnergy": 13900,
+    "avgPower": 3650,
+    "distance": 590
+  },
+  {
+    "date": "2024-01-27",
+    "avgSpeed": 128,
+    "maxSpeed": 153,
+    "totalEnergy": 13800,
+    "avgPower": 3620,
+    "distance": 580
+  },
+  {
+    "date": "2024-01-28",
+    "avgSpeed": 127,
+    "maxSpeed": 152,
+    "totalEnergy": 13700,
+    "avgPower": 3600,
+    "distance": 570
+  },
+  {
+    "date": "2024-01-29",
+    "avgSpeed": 126,
+    "maxSpeed": 151,
+    "totalEnergy": 13600,
+    "avgPower": 3580,
+    "distance": 560
+  },
+  {
+    "date": "2024-01-30",
+    "avgSpeed": 125,
+    "maxSpeed": 150,
+    "totalEnergy": 13500,
+    "avgPower": 3550,
+    "distance": 550
+  },
+  {
+    "date": "2024-01-31",
+    "avgSpeed": 124,
+    "maxSpeed": 149,
+    "totalEnergy": 13400,
+    "avgPower": 3520,
+    "distance": 540
+  },
+  {
+    "date": "2024-02-01",
+    "avgSpeed": 123,
+    "maxSpeed": 148,
+    "totalEnergy": 13300,
+    "avgPower": 3500,
+    "distance": 530
+  },
+  {
+    "date": "2024-02-02",
+    "avgSpeed": 122,
+    "maxSpeed": 147,
+    "totalEnergy": 13200,
+    "avgPower": 3480,
+    "distance": 520
+  },
+  {
+    "date": "2024-02-03",
+    "avgSpeed": 121,
+    "maxSpeed": 146,
+    "totalEnergy": 13100,
+    "avgPower": 3450,
+    "distance": 510
+  },
+  {
+    "date": "2024-02-04",
+    "avgSpeed": 120,
+    "maxSpeed": 145,
+    "totalEnergy": 13000,
+    "avgPower": 3420,
+    "distance": 500
+  },
+  {
+    "date": "2024-02-05",
+    "avgSpeed": 119,
+    "maxSpeed": 144,
+    "totalEnergy": 12900,
+    "avgPower": 3400,
+    "distance": 490
+  },
+  {
+    "date": "2024-02-06",
+    "avgSpeed": 118,
+    "maxSpeed": 143,
+    "totalEnergy": 12800,
+    "avgPower": 3380,
+    "distance": 480
+  },
+  {
+    "date": "2024-02-07",
+    "avgSpeed": 117,
+    "maxSpeed": 142,
+    "totalEnergy": 12700,
+    "avgPower": 3350,
+    "distance": 470
+  },
+  {
+    "date": "2024-02-08",
+    "avgSpeed": 116,
+    "maxSpeed": 141,
+    "totalEnergy": 12600,
+    "avgPower": 3320,
+    "distance": 460
+  },
+  {
+    "date": "2024-02-09",
+    "avgSpeed": 115,
+    "maxSpeed": 140,
+    "totalEnergy": 12500,
+    "avgPower": 3300,
+    "distance": 450
+  },
+  {
+    "date": "2024-02-10",
+    "avgSpeed": 114,
+    "maxSpeed": 139,
+    "totalEnergy": 12400,
+    "avgPower": 3280,
+    "distance": 440
+  },
+  {
+    "date": "2024-02-11",
+    "avgSpeed": 113,
+    "maxSpeed": 138,
+    "totalEnergy": 12300,
+    "avgPower": 3250,
+    "distance": 430
+  },
+  {
+    "date": "2024-02-12",
+    "avgSpeed": 112,
+    "maxSpeed": 137,
+    "totalEnergy": 12200,
+    "avgPower": 3220,
+    "distance": 420
+  },
+  {
+    "date": "2024-02-13",
+    "avgSpeed": 111,
+    "maxSpeed": 136,
+    "totalEnergy": 12100,
+    "avgPower": 3200,
+    "distance": 410
+  },
+  {
+    "date": "2024-02-14",
+    "avgSpeed": 110,
+    "maxSpeed": 135,
+    "totalEnergy": 12000,
+    "avgPower": 3180,
+    "distance": 400
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2024-01-15T10:00:00Z",
+    "speed": 120,
+    "power": 3500,
+    "energy": 1250,
+    "mass": 450,
+    "powerType": "Elettrica"
+  },
+  {
+    "timestamp": "2024-01-15T10:00:02Z",
+    "speed": 125,
+    "power": 3600,
+    "energy": 1255,
+    "mass": 450,
+    "powerType": "Elettrica"
+  },
+  {
+    "timestamp": "2024-01-15T10:00:04Z",
+    "speed": 130,
+    "power": 3700,
+    "energy": 1260,
+    "mass": 450,
+    "powerType": "Elettrica"
+  },
+  {
+    "timestamp": "2024-01-15T10:00:06Z",
+    "speed": 128,
+    "power": 3650,
+    "energy": 1265,
+    "mass": 450,
+    "powerType": "Elettrica"
+  },
+  {
+    "timestamp": "2024-01-15T10:00:08Z",
+    "speed": 132,
+    "power": 3750,
+    "energy": 1270,
+    "mass": 450,
+    "powerType": "Elettrica"
+  }
+]
+
+
